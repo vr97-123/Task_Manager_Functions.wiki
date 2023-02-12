@@ -1,0 +1,3 @@
+Welcome to the Task_Mnanger_Functions wiki!
+
+This Python program is a modified version of a previous Task Manager project that manages tasks. The program has functions for user registration, adding tasks, viewing all tasks or just those assigned to a user, marking tasks as complete, editing tasks, and generating reports. The program prevents duplicates in user registration and allows users to view, complete, and edit tasks easily. The admin user can generate two text files, task_overview.txt and user_overview.txt, that show statistics on tasks and users. The statistics can be displayed on the screen if the text files exist.
